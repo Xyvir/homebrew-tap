@@ -1,8 +1,8 @@
 cask "lithic" do
-  version "12.18.26-2054"
-  sha256 "a1bc2c1e8d1f4f56c2d7d7c93d1ddb7bf1e041384ad4637d8e45c5a988157da5"
+  version "12.19.26-0449"
+  sha256 "600400fe063a27f6e3ed91bc289b76d9453e0e06fbfe4f3b609c4a64d5367f64"
 
-  url "https://github.com/Xyvir/Lithic-UK/releases/download/build-2026.12.18-2054/Lithic_#{version}.dmg"
+  url "https://github.com/Xyvir/Lithic-UK/releases/download/build-2026.12.19-0449/Lithic_#{version}.dmg"
   name "Lithic"
   desc "Outliner knowledgebase built on TiddlyWiki"
   homepage "https://lithic.uk"
